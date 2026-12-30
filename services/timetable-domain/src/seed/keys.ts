@@ -1,0 +1,1 @@
+export const TIMETABLE_PK = 'TIMETABLE#WEEKDAY';

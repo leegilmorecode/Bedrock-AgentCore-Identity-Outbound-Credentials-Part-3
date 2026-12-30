@@ -1,0 +1,30 @@
+{
+  "name": "@gilmore-rail/domain-api-kit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "What the four GilmoreRAIL domain APIs have in common: an agent-facing contract, its OpenAPI document and the Lambda handler that serves it",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./contract": "./src/contract.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@aws-lambda-powertools/logger": "2.38.0",
+    "@aws-lambda-powertools/metrics": "2.38.0",
+    "@aws-lambda-powertools/tracer": "2.38.0",
+    "@gilmore-rail/shared-domain": "workspace:*",
+    "@middy/core": "^7.9.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.150",
+    "@types/node": "^24.19.4",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

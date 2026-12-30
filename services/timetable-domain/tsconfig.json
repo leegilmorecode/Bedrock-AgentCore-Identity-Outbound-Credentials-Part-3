@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "paths": {
+      "@adapters/*": ["./src/adapters/*"],
+      "@contract": ["./src/contract.ts"],
+      "@domain/*": ["./src/domain/*"],
+      "@use-cases/*": ["./src/use-cases/*"]
+    }
+  },
+  "include": ["src/**/*.ts", "vitest.config.mts"]
+}
