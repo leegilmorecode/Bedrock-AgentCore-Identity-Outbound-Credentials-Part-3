@@ -12,7 +12,7 @@ _The deployed console. Each tool call names the team that answered it, and the p
 
 > Note: This is a learning example. The console and the `/v1` API are not authenticated, so anyone with the CloudFront URL can run the agent and spend model tokens. Remove the stacks when you are done.
 
-You can find the associated article here: (link to follow)
+You can find the associated article here: https://medium.com/@leejamesgilmore/bedrock-agentcore-identity-agent-identity-and-outbound-credentials-on-aws-7d40db77bab2
 
 This is part 3 of 9 in the GilmoreRAIL series. Previous: [Part 2, Bedrock AgentCore Gateway](https://github.com/leegilmorecode/Bedrock-AgentCore-Gateway-REST-APIs-to-MCP-Tools-Part-2), where the four teams' APIs become MCP tools.
 
